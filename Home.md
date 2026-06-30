@@ -1,7 +1,7 @@
-# Welcome to the wiki!
+# ¡Bienvenido a la wiki!
 
-Here you'll find all the sections you need to implement your project quickly and easily.
+Aquí podrás encontrar todas las secciones para poder implementar tu proyecto de manera rápida y simple.
 
-## Navigation Index
+## Índice de navegación
 
-[Project Explanation](/project.md)
+[Explicación del proyecto](/proyecto.md)
